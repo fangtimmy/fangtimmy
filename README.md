@@ -6,5 +6,5 @@
 - ✍️ I write (in Chinese) about security, dev tooling and tinkering at [blog.timmy.host](https://blog.timmy.host)
 
 <!-- STATS:START (auto-updated by .github/workflows/stats.yml, do not edit) -->
-⭐ 48 stars · 🕓 1,030 commits · 🔀 7 PRs · 👥 54 followers
+⭐ 49 stars · 🕓 1,031 commits · 🔀 7 PRs · 👥 54 followers
 <!-- STATS:END -->
